@@ -1,0 +1,28 @@
+HOW TO RUN THE PHARMACY COST PREDICTION WEB APPLICATION
+
+===================================================
+Follow these steps to configure your environment and launch the Flask application:
+1. Prerequisite:-
+Ensure Python 3.12.10 is installed on your Windows system. 
+2. Open Terminal:-
+Open PowerShell or Command Prompt inside the project directory:
+Or open 
+3. Create Virtual Environment:-
+Run the following command to isolate project dependencies:
+python -m venv venv
+4. Activate Virtual Environment:-
+Execute the activation script:
+- In PowerShell:
+  ./venv/scripts/Activate
+5. Install Dependencies:-
+Install the required packages from requirements.txt:
+pip install -r requirements.txt
+6. Launch the Application:-
+Run the main server script:
+python app.py
+7. Open in Browser:-
+Once startup completes, open your browser and navigate to:
+http://127.0.0.1:5000/
+
+
+
